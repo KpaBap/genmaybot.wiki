@@ -8,5 +8,6 @@ This is a list of stuff that needs to bicyclify the bot.
 * rules – rule search, rotd
 * sheldon brown quick search -
 * tell user module 
+* !time command to show the current time in a given user's location
 
 *Put your name behind a module if you intend to write it*

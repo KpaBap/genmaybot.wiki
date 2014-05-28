@@ -2,6 +2,7 @@ This is a list of stuff that needs to bicyclify the bot.
 
 
 ### New modules
+* !chainlove - show current chainlove deal
 * !quote - search quote db
 * rules – rule search, rotd
 * sheldon brown quick search -

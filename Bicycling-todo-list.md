@@ -6,7 +6,7 @@ This is a list of stuff that needs to bicyclify the bot.
 * rules – rule search, rotd
 * sheldon brown quick search -
 * tell user module 
-* !time command to show the current time in a given user's location - DONE (KpaBap)
+
 
 *Put your name behind a module if you intend to write it*
 
@@ -14,3 +14,4 @@ This is a list of stuff that needs to bicyclify the bot.
 * bikephoto - beardedwizard
 * bike - beardedwizard
 * photo - beardedwizard
+* !time command to show the current time in a given user's location - KpaBap

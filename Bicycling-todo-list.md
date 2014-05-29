@@ -2,7 +2,6 @@ This is a list of stuff that needs to bicyclify the bot.
 
 
 ### New modules
-* !chainlove - show current chainlove deal
 * !quote - search quote db
 * rules – rule search, rotd
 * sheldon brown quick search -
@@ -12,6 +11,7 @@ This is a list of stuff that needs to bicyclify the bot.
 *Put your name behind a module if you intend to write it*
 
 ## DONE Modules
+* !chainlove - show current chainlove deal - fittysix
 * !bikephoto - beardedwizard
 * !bike - beardedwizard
 * !photo - beardedwizard

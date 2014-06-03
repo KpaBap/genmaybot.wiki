@@ -11,7 +11,7 @@ This is a list of stuff that needs to bicyclify the bot.
 *Put your name behind a module if you intend to write it*
 
 ## DONE Modules
-* Update strava to "!command [arg] [val]" syntax
+* Update strava to "!command [arg] [val]" syntax - beardedwizard
 * !nick - says "Change your nick with /nick"  - beardedwizard
 ** !data - says "Dont ask to ask, just ask" - implement with !nick - beardedwizard
 * !chainlove - show current chainlove deal - fittysix

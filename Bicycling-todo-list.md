@@ -2,7 +2,7 @@ This is a list of stuff that needs to bicyclify the bot.
 
 
 ### New modules
-
+* update !location to "!command [arg] [val]" syntax
 * rules – rule search, rotd
 * sheldon brown quick search -
 * tell user module 
